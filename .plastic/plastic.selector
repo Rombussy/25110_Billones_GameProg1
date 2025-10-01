@@ -1,0 +1,4 @@
+repository "Activity1GameProg/Activity1GameProg@18968283234493@cloud"
+  path "/"
+    br "/main"
+    co "/main"
